@@ -1,4 +1,4 @@
-# ARM Microcontroller-Based Secure RFID Employee Attendance and Access Management System
+# RFID Employee Attendance and Access Management System
 
 🚀 Key Features
 - RFID-based employee identification.
